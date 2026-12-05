@@ -5,6 +5,8 @@
 
 🥚 [質量と媒質 — 質量記録型社会保障をめぐる考察](./docs/mass-and-medium.md)（起点：[協働アーキテクチャ](./docs/mass-recorded-social-security.html)）
 
+🔧 [直せる社会 — 参加・根拠・異議・修正の設計図（第一原理 1＋1＋1＋1＝1 の四本の軸）](./correctable-society/)
+
 
 # 🌍 WCCC – World Contribution Circulation Council
 ### International Standard Proposal for AI Safety, Contribution Circulation, and Fair Knowledge Flow
